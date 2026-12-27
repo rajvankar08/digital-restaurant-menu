@@ -2,6 +2,8 @@
 
 A responsive digital restaurant menu website built with **HTML5 and CSS3**.
 
+🌐 **Live Demo:** https://rajvankar08.github.io/digital-restaurant-menu/
+
 ## ✨ Features
 
 - Categorized menu sections (starters, main course, desserts and more)
